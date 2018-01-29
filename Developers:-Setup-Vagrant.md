@@ -79,7 +79,7 @@ WORK_SPACE_LOCATION
 |-UofMeme
 ```
 ##### Set up GUI by Installing Ubuntu Desktop
-**Note:** When prompted to choose X display manager, select **lightgdm**
+**Note:** When prompted to choose X display manager, select **lightdm**
  ```sh
  $ curl -o install_ubuntu_desktop.sh http://www3.cs.umanitoba.ca/~wodih/dev/install_ubuntu_desktop.txt
  $ chmod 755 ./install_ubuntu_desktop.sh
