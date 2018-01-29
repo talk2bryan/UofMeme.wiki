@@ -24,6 +24,7 @@ Or use the equivalent command for your host machine OS.
 $ vagrant init hashicorp/precise32
 ```
 This creates a Vagrant file in the directory. Replace this file with [this Vagrantfile](https://gist.github.com/talk2bryan/25a295301b24df89403c77494eb007c4)
+
 Now start box:
 ```sh
     $ vagrant up
@@ -67,9 +68,10 @@ Now start box:
         $ git clone git@github.com:talk2bryan/UofMeme.git
     ```
 - Now, your directory structure looks like this:
-    >    WORK_SPACE_LOCATION
-    >   |------ UofMeme
-
+```
+WORK_SPACE_LOCATION
+|-UofMeme
+```
 ##### Set up GUI by Installing Ubuntu Desktop
 **Note:** When prompted to choose X display manager, select **lightgdm**
  ```sh
@@ -78,4 +80,4 @@ Now start box:
  $ ./install_ubuntu_desktop.sh
  ```
  - Restart machine
- - On restart, accept upgrade to 16.04 LTS. Or to 14.04, then to 16.04 LTS.
+ - On restart, accept upgrade to 16.04 LTS (Or to 14.04, then to 16.04 LTS on second restart).
