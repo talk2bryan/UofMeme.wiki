@@ -11,6 +11,12 @@ WORK_SPACE_LOCATION =  "/location/of/project/on/host/computer"
 VM username: vagrant
 VM password: vagrant
 ```
+##### Get pem file for AWS access
+Download `memedev.pem` from [here](https://www.dropbox.com/s/veq9c4ccqhe2dk5/memedev.pem?dl=0). Store it in SSH home folder.
+```sh
+$ mv ~/Downloads/memedev.pem ~/.ssh/
+```
+**Note:** Vagrant copies the file from this location. Change `$SOURCE_DIR/` in the Vagrantfile you will download in the following steps to reflect the location of `memedev.pem` on your computer.
 
 ##### Add Vagrant Box
 If using a Linux machine...
