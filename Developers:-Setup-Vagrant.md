@@ -1,0 +1,81 @@
+# Vagrant Set-up Instructions.
+Things you need:
+- Download and install VirtualBox.
+    - And VirtualBox Guest Additions 
+- Install Vagrant on your  machine
+    - [Get Vagrant here for your machine type](https://www.vagrantup.com/downloads.html)
+
+#### Definition(s)
+```sh
+WORK_SPACE_LOCATION =  "/location/of/project/on/host/computer"
+VM username: vagrant
+VM password: vagrant
+```
+
+##### Add Vagrant Box
+If using a Linux machine...
+```sh
+$ vagrant box add hashicorp/precise32
+```
+Or use the equivalent command for your host machine OS.
+
+##### Create the Virtual Environment
+```sh
+$ vagrant init hashicorp/precise32
+```
+This creates a Vagrant file in the directory. Replace this file with [this Vagrantfile](https://gist.github.com/talk2bryan/25a295301b24df89403c77494eb007c4)
+Now start box:
+```sh
+    $ vagrant up
+```
+##### On the Ubuntu 12.04 LTS 32-bit box
+>Welcome to Ubuntu 12.04.5 LTS (GNU/Linux 3.2.0-23-generic-pae i686). Welcome to your Vagrant-built virtual machine.
+> **Note:** If asked for password for login info; 
+> username: **vagrant**
+> password: **vagrant**
+
+- Update libraries and required tools.
+    ```sh
+    $ sudo apt-get update && sudo apt-get upgrade -y 
+    $ sudo apt-get install git -y
+    $ sudo apt-get install curl -y
+    ```
+- Get and run post-installation scripts
+    **Note:** For some reason, running ./post_install_script.sh works one in 3 times. but if you run the commands one at a time, you get the desired behaviour - which I found weird.
+    ```sh
+    $ curl -o post_install_script.sh http://www3.cs.umanitoba.ca/~wodih/dev/pre_install_script.txt
+    $ curl -o install_rails.sh http://www3.cs.umanitoba.ca/~wodih/dev/install_rails.txt 
+    $ chmod 755 ./post_install_script.sh
+    $ chmod 755 ./install_rails.sh
+    $ ./post_install_script.sh # Or execute content line by line if errors occur.
+    ```
+- Upgrade libraries
+    ```sh
+    $ sudo apt-get upgrade -y # Choose sda for GRUB location
+    ```
+
+##### Clone Repository
+- Set up Git usename and email:
+    ```sh
+    $ cd $WORK_SPACE_LOCATION
+    $ git config user.name "FirstName LastName"
+    $ git config user.name "ldap@domain.com" # GitHub associated email address
+    ```
+- Set up SSH key for GitHub access. Find instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
+- Clone repository using:
+    ```sh
+        $ git clone git@github.com:talk2bryan/UofMeme.git
+    ```
+- Now, your directory structure looks like this:
+    >    WORK_SPACE_LOCATION
+    >   |------ UofMeme
+
+##### Set up GUI by Installing Ubuntu Desktop
+**Note:** When prompted to choose X display manager, select **lightgdm**
+ ```sh
+ $ curl -o install_ubuntu_desktop.sh http://www3.cs.umanitoba.ca/~wodih/dev/install_ubuntu_desktop.txt
+ $ chmod 755 ./install_ubuntu_desktop.sh
+ $ ./install_ubuntu_desktop.sh
+ ```
+ - Restart machine
+ - On restart, accept upgrade to 16.04 LTS. Or to 14.04, then to 16.04 LTS.
