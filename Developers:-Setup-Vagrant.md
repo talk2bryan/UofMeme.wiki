@@ -87,3 +87,5 @@ WORK_SPACE_LOCATION
  ```
  - Restart machine
  - On restart, accept upgrade to 14.04 LTS.
+     - If it requests for admin password, set the password of `root` to `vagrant` or whatever. [Here's how](https://gist.github.com/talk2bryan/d7a397914d9eda6183e4fbefb58a1126)
+    - Try again. (From the Updates menu).
