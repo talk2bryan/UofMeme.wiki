@@ -80,4 +80,4 @@ WORK_SPACE_LOCATION
  $ ./install_ubuntu_desktop.sh
  ```
  - Restart machine
- - On restart, accept upgrade to 16.04 LTS (Or to 14.04, then to 16.04 LTS on second restart).
+ - On restart, accept upgrade to 14.04 LTS.
