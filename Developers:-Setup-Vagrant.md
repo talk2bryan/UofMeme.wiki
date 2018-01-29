@@ -35,6 +35,8 @@ Now start box:
 ```sh
     $ vagrant up
 ```
+Wait till Vagrant runs post-installation and mounts Guest Additions. The machine will restart, enter username and password. 
+**Please wait till script finishes running on host terminal before you continue!!!**
 ##### On the Ubuntu 12.04 LTS 32-bit box
 >Welcome to Ubuntu 12.04.5 LTS (GNU/Linux 3.2.0-23-generic-pae i686). Welcome to your Vagrant-built virtual machine.
 > **Note:** If asked for password for login info; 
@@ -43,22 +45,21 @@ Now start box:
 
 - Update libraries and required tools.
     ```sh
-    $ sudo apt-get update && sudo apt-get upgrade -y 
-    $ sudo apt-get install git -y
-    $ sudo apt-get install curl -y
+    $ sudo apt-get update && sudo apt-get upgrade -y # select sda1 for GRUB installation location
+    $ sudo apt-get install git curl -y
     ```
 - Get and run post-installation scripts
-    **Note:** For some reason, running ./post_install_script.sh works one in 3 times. but if you run the commands one at a time, you get the desired behaviour - which I found weird.
+    **Note:** For some reason, running `./post_install_script.sh` completes without errors one in 3 times. But, if you run the commands one at a time, you get the desired behaviour - which I found really frustrating.
     ```sh
-    $ curl -o post_install_script.sh http://www3.cs.umanitoba.ca/~wodih/dev/pre_install_script.txt
-    $ curl -o install_rails.sh http://www3.cs.umanitoba.ca/~wodih/dev/install_rails.txt 
-    $ chmod 755 ./post_install_script.sh
-    $ chmod 755 ./install_rails.sh
+    $ curl -o get_files.sh http://www3.cs.umanitoba.ca/~wodih/dev/get_files.txt
+    $ chmod 755 ./get_files.sh && ./get_files.sh
+    $ sudo ./postinstall.sh
     $ ./post_install_script.sh # Or execute content line by line if errors occur.
+    $ sudo reboot
     ```
-- Upgrade libraries
+- Run Rails installation Script on reboot
     ```sh
-    $ sudo apt-get upgrade -y # Choose sda for GRUB location
+    $ ./install_rails.sh
     ```
 
 ##### Clone Repository
