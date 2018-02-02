@@ -65,9 +65,10 @@ Wait till Vagrant runs post-installation and mounts Guest Additions. The machine
 ##### Clone Repository
 - Set up Git usename and email:
     ```sh
+    $ mkdir $WORK_SPACE_LOCATION
     $ cd $WORK_SPACE_LOCATION
-    $ git config user.name "FirstName LastName"
-    $ git config user.email"ldap@domain.com" # GitHub associated email address
+    $ git config --global user.name "FirstName LastName"
+    $ git config --global user.email"ldap@domain.com" # GitHub associated email address
     ```
 - Set up SSH key for GitHub access. Find instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 - Clone repository using:
