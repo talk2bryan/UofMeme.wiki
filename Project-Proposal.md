@@ -1,0 +1,1 @@
+TODO: Migrate the proposal from Google Docs to GitHub. Should be in Markdown format.
