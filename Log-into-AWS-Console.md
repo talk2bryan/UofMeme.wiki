@@ -1,0 +1,2 @@
+Each developer will assume the user `uofmeme_developer` which has AdministratorAccess to the console. Log in [here](https://587083289385.signin.aws.amazon.com/console) to view and manage the EC2 console.
+**The login credentials are contained in the `credentials.csv` file located in the project folder.**
