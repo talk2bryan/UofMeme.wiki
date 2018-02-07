@@ -99,4 +99,3 @@ We plan on building the server backend using Ruby. While researching different l
 3. Readability - Code works, but is it intuitive? Variable names, length of functions, separation of concerns, all that software engineering stuff.
 4. Reviewer: A member of the group familiar with the code that is being submitted. Someone who can give an LGTM!
 ***
-&copy;UofMeme 2018
