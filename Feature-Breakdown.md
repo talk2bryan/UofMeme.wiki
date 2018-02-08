@@ -13,7 +13,6 @@ TODO: add more information for future
 - text field for description / title
 - score variable
 - publish post button
-- _preview post button?_
 #### Publish a post
 - take data from 'new post' page and save it
 - update list of posts on main page with new post
