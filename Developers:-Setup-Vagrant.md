@@ -1,6 +1,6 @@
 # Vagrant Set-up Instructions.
 Things you need:
-- Download and install VirtualBox.
+- Download and install VirtualBox (5.2.x).
     - And VirtualBox Guest Additions 
 - Install Vagrant on your  machine
     - [Get Vagrant here for your machine type](https://www.vagrantup.com/downloads.html)
