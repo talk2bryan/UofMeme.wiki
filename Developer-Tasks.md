@@ -2,9 +2,16 @@ TODO: refine tasks and create trello cards from these
 # UofMeme Developer Tasks
 #### Main page
 - list of post objects each with associated post information
+   - image posted
+   - number of comments
    - each post has two clickable buttons for voting
    - associated query to gather data
+- button for users to upload their own meme
 - button to bring user to a 'create post' page
+#### Upload meme page
+- text field to receive poster's name
+- file field for poster to upload meme (image)
+- text field to receive description of post.
 #### New post page
 - list of image objects that users can select to use for their post
    - tell the user which they are choosing somehow
