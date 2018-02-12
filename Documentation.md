@@ -1,1 +1,18 @@
-TODO:
+UofMeme can be accessed at http://ec2-18-221-244-183.us-east-2.compute.amazonaws.com/
+
+### Running UofMeme locally
+
+#### Definition(s)
+```sh
+PROJECT_FOLDER =  "/location/of/cloned/project/on/host/computer"
+```
+* Get and set up the vagrant image [here](https://github.com/talk2bryan/UofMeme/wiki/Developers:-Setup-Vagrant)
+* Clone the repository into ``` $PROJECT_FOLDER```.
+* In ``` $PROJECT_FOLDER```, run the following commands:
+```sh
+$ bundle
+$ rake
+$ rails s
+```
+* Open your browser and go to ```localhost:3000``` to interact with application locally
+
