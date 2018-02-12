@@ -3,10 +3,15 @@ TODO: add more information for future
 ## Features
 #### Main page
 - display list of posts and each posts associated information
-   - picture
-   - description/title
-   - score
+   - poster
+   - image
+   - votes
+- button to upload a meme
 - button to create a new post
+#### Upload a post
+- text field to receive poster's name
+- file field for image upload
+- text field to receive description of post
 #### Create a new post
 - list of images to select from
 - text field for text to add to image
