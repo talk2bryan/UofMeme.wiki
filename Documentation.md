@@ -32,3 +32,8 @@ $ rails s
 ```
 * Open your browser and go to ```localhost:3000``` to interact with application locally
 
+### Tests and Continuous Integration
+Each component has a suite of unit tests and Travis CI is used for Continuous Integration tests.
+
+### Deployments and rollbacks
+* https://github.com/talk2bryan/UofMeme/wiki/Deployment-and-Rollback-Instructions
