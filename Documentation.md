@@ -1,5 +1,17 @@
 UofMeme can be accessed at http://ec2-18-221-244-183.us-east-2.compute.amazonaws.com/
 
+### About the dev. and production environments
+* Versions for Ruby:
+  * Rails: 5.2.0.beta2
+  * Ruby: 2.4.1
+  * RVM: 1.29.3
+
+* System dependencies:
+  * Development Environment
+    * Ubuntu 14.04 LTS (32-bit version)
+  * Production Environment
+    * 16.04.3 LTS (64-bit version) hosted on AWS EC2
+
 ### Running UofMeme locally
 
 #### Definition(s)
