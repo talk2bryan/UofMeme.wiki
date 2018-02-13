@@ -1,6 +1,6 @@
 ## Welcome to the UofMeme wiki!
 
-Stressed from school work? Do you want to laugh at memes while walking from one class to the food court? Have you always believed you are a content creator on the inside? Or are you looking for memes to lighten up your presentation? We got you!!!
+Stressed from school work? Do you want to laugh at memes while walking from one class to the food court? Have you always believed you are a content creator on the inside? Or are you looking for memes to lighten up your presentation? Say no more!!!
 
 ### We bring you, UofMeme - University of Manitoba's exclusive meme sharing app! 
 
