@@ -1,4 +1,3 @@
-# Vagrant Set-up Instructions.
 Things you need:
 - Download and install VirtualBox (5.2.x).
     - And VirtualBox Guest Additions 
