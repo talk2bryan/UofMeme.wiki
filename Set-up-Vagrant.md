@@ -3,7 +3,7 @@ Things you need:
     - And VirtualBox Guest Additions 
 - Install Vagrant on your  machine
     - [Get Vagrant here for your machine type](https://www.vagrantup.com/downloads.html)
-- Download the vagrant image [here](https://mega.nz/fm/transfers)
+- Download the vagrant image [here](https://mega.nz/#!Jg0AnJpS)
 
 ##### Create the Virtual Environment
 ```sh
