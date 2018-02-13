@@ -27,10 +27,14 @@ $ git clone git@github.com:talk2bryan/UofMeme.git
 ```sh
 $ bundle
 $ rake
-$ /bin/rails db:migrate RAILS_ENV=development  # Migrate db and set environment to development
+$ bin/rails db:migrate RAILS_ENV=development  # Migrate db and set environment to development
 $ rails s
 ```
 * Open your browser and go to ```localhost:3000``` to interact with application locally
+
+
+### Architecture
+#### Model-View-Controller
 
 ### Tests and Continuous Integration
 Each component has a suite of unit tests and Travis CI is used for Continuous Integration tests.
