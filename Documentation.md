@@ -8,6 +8,9 @@ PROJECT_FOLDER =  "/location/of/cloned/project/on/host/computer"
 ```
 * Get and set up the vagrant image [here](https://github.com/talk2bryan/UofMeme/wiki/Developers:-Setup-Vagrant)
 * Clone the repository into ``` $PROJECT_FOLDER```.
+```sh
+$ git clone git@github.com:talk2bryan/UofMeme.git
+```
 * In ``` $PROJECT_FOLDER```, run the following commands:
 ```sh
 $ bundle
