@@ -1,8 +1,8 @@
 1. Opening brackets for functions should be on the same line as the function name and closing brackets should be aligned 
    with the function name. E.g:- 
-   some_function(){
+   **some_function(){
       //place code here
-   }
+   }**
 
 2. A function should only do one thing.
 
