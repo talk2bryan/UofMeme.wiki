@@ -12,6 +12,6 @@
 
 4. Use lower cases with underscores for naming variables, functions and classes. E.g: some_function().
 
-5. use /****/ for comments that have more than one line and use **"//"** for single line comments.
+5. use **/****/** for comments that have more than one line and use **"//"** for single line comments.
 
 6. Ensure to indent the code within a function block to allow for easy reading and understanding.
