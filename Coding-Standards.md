@@ -19,7 +19,7 @@
    so people can be annoyed when they read this unnecessarily long comment. Don't be mad, thanks.
    */
    ```
-6.  And ``//`` for single line comments:
+6. And ``//`` for single line comments:
    ```java
    // This is a single-line comment.
    ```
