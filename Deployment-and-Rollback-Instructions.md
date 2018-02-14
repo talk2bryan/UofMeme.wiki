@@ -6,7 +6,7 @@ $ cap production deploy
 ```
 
 ## Rollbacks
-There are 5 saved releases at each point in time located at ```~/apps/UofMeme/releases``` in the production server, each named with a timestamp.
+There are 5 saved releases at each point in time located at ```~/apps/UofMeme/releases``` on the production server, each named with a timestamp.
 * Rollback to previously deployed version:
 ```sh
 $ cap production deploy:rollback
