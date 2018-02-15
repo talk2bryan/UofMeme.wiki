@@ -18,7 +18,7 @@ UofMeme can be accessed at http://ec2-18-221-244-183.us-east-2.compute.amazonaws
 ```sh
 PROJECT_FOLDER =  "/location/of/cloned/project/on/host/computer"
 ```
-* Get and set up the vagrant image [here](https://github.com/talk2bryan/UofMeme/wiki/Set-up-Vagrant)
+* Install ImagaMagick: ``` sudo apt-get install -y imagemagick ```
 * Clone the repository into ``` $PROJECT_FOLDER```.
 ```sh
 $ git clone git@github.com:talk2bryan/UofMeme.git
