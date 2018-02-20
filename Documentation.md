@@ -36,8 +36,16 @@ $ rails s
 ### Architecture
 #### Model-View-Controller
 
+**Model:** This handles the interaction with our database, performs the business logic, as well as data validation. Those are currently found in `app/models`
+
+**View:** These are the content and layout information sent back to the browser. The implementation can be found in `app/views`
+
+**Controller:** Directly in charge of traffic between parts. The controllers parses data submissions, user requests, as well as cookies. They also return the response body and metadata to the server. The implementation can be found in `app/controllers`
+
+The server architecture can be found at https://github.com/talk2bryan/UofMeme/wiki/Server-Architecture
+
 ### Tests and Continuous Integration
-Each component has a suite of unit tests and Travis CI is used for Continuous Integration tests.
+Each component has a suite of unit tests and _**Travis CI**_ is used for Continuous Integration tests.
 
 ### Deployments and rollbacks
 * https://github.com/talk2bryan/UofMeme/wiki/Deployment-and-Rollback-Instructions
