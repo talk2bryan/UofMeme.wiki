@@ -14,3 +14,6 @@ The server also combines the raw data received from the Controller into a fittin
 
 Here is a diagram of the interaction between Nginx and Puma
 ![Our server configuration](https://github.com/talk2bryan/UofMeme/blob/master/documentation_resources/images/UofMeme_Server_Concept.png)
+
+Here is also a high-level diagram of how the application interacts with both mobiles and PC's
+![High Level representation of our application](https://github.com/talk2bryan/UofMeme/blob/master/documentation_resources/images/UofMeme_HighLevel_Arch.jpeg)
