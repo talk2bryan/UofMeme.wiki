@@ -1,4 +1,3 @@
-TODO: add more information for future
 # UofMeme Feature Breakdown
 ## Features
 #### Main page
@@ -23,3 +22,6 @@ TODO: add more information for future
 - update list of posts on main page with new post
 #### Vote on a post
 - +1 and -1 buttons on each post to enable voting
+
+## Database Schema
+![UofMeme DB schema](https://github.com/talk2bryan/UofMeme/blob/master/documentation_resources/images/UofMeme_DB_Schema.png)
