@@ -45,7 +45,9 @@ $ rails s
 The server architecture can be found at https://github.com/talk2bryan/UofMeme/wiki/Server-Architecture
 
 ### Tests and Continuous Integration
-Each component has a suite of unit tests and _**Travis CI**_ is used for Continuous Integration tests.
+* Each component has a suite of unit tests.
+* We also are using the _**rspec-rails**_ testing framework. Refer to [rspec-rails homepage](https://github.com/rspec/rspec-rails)
+* And _**Travis CI**_ is used for Continuous Integration tests.
 
 ### Deployments and rollbacks
 * https://github.com/talk2bryan/UofMeme/wiki/Deployment-and-Rollback-Instructions
