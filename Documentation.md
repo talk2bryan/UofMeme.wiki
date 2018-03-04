@@ -1,4 +1,4 @@
-UofMeme can be accessed at http://ec2-18-221-244-183.us-east-2.compute.amazonaws.com/
+UofMeme can be accessed at http://ec2-18-188-3-137.us-east-2.compute.amazonaws.com/
 
 ### About the dev. and production environments
 * Versions for Ruby:
