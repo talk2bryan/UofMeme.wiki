@@ -1,4 +1,4 @@
-1. Login to deploy
+1. Log into deploy
 ```sh
 $ ssh deploy
 ```
