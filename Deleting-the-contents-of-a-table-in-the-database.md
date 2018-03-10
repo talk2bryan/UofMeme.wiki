@@ -6,13 +6,13 @@ $ ssh deploy
 ```sh
 $ mysql -u root -p
 ``` 
-  Enter the password for root
+3. Enter the password for root
 
-3. Switch the database to uofmeme_app_production
+4. Switch the database to uofmeme_app_production
 ```sh
 $ use uofmeme_app_production
 ```
-4. Truncate the table you want to delete (for example posts table)
+5. Truncate the table you want to delete (for example posts table)
 ```sh 
 $ truncate table posts;
 ```
