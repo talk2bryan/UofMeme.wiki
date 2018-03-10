@@ -6,7 +6,7 @@ $ ssh deploy
 ```sh
 $ mysql -u root -p
 ``` 
-Enter the password for root
+  Enter the password for root
 
 3. Switch the database to uofmeme_app_production
 ```sh
