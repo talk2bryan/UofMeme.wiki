@@ -2,7 +2,7 @@
 U of Meme is built on React Native and Expo. React Native is a library for making native apps based on ReactJS. Expo has a few libraries and tools that build on React Native which makes development easier (get up and running instantly and it comes bundled with APIs that simplify common tasks in apps). 
 
 ## Getting Started
-1. **Node** and **Java Development Kit**
+1. Install **Node** and **Java Development Kit**
    * Install Node
       ```sh
       $ curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
@@ -52,7 +52,7 @@ U of Meme is built on React Native and Expo. React Native is a library for makin
 
 ## Running the app
 1. On XDE, click **Project** and select **Open Project**. Open the UofMeme/mobile directory.
-2. If you have your Android Emulator running, click **Device** and select** Open on Android**. If you downloaded the Expo client, click **Share** and scan the QR code on Expo client. 
+2. If you have your Android Emulator running, click **Device** and select **Open on Android**. If you downloaded the Expo client, click **Share** and scan the QR code on Expo client. 
 3. You should be able to see your app running. 
 
  
