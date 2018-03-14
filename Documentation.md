@@ -32,6 +32,9 @@ $ rails s
 ```
 * Open your browser and go to ```localhost:3000``` to interact with application locally
 
+#### Running the Mobile Native App
+  * See the [Android Wiki Page](https://github.com/talk2bryan/UofMeme/wiki/Android-Development)
+
 
 ### Architecture
 #### Model-View-Controller
