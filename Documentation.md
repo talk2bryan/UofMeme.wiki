@@ -1,5 +1,21 @@
 UofMeme can be accessed at http://uofmeme.solutions/
 
+### API Endpoints
+The API exposes the following RESTful endpoints.
+
+|**Endpoint**                 |   **Functionality**            |
+|-----------------------------|--------------------------------|
+|GET /users		      | List all users                 |
+|GET /posts		      |	List all posts                 |
+|POST /posts		      |	Create a new post              |
+|GET /posts/:id		      |	Get a post                     |
+|PUT /posts/:id		      |	Update a post                  |
+|DELETE /posts/:id	      |	Delete a post and its comments |
+|GET /posts/:id/comments      |	Get a post comment             |
+|PUT /posts/:id/comments      |	Update a post comment          |
+|DELETE /posts/:id/comments   | Delete a post comment          |
+
+
 ### About the dev. and production environments
 * Versions for Ruby:
   * Rails: 5.2.0.beta2
