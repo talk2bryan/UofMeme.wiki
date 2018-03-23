@@ -5,16 +5,11 @@ The API exposes the following RESTful endpoints.
 
 |**Endpoint**                 |   **Functionality**            |
 |-----------------------------|--------------------------------|
-|GET /users		      | List all users                 |
-|GET /posts		      |	List all posts                 |
-|POST /posts		      |	Create a new post              |
-|GET /posts/:id		      |	Get a post                     |
-|PUT /posts/:id		      |	Update a post                  |
-|DELETE /posts/:id	      |	Delete a post and its comments |
-|GET /posts/:id/comments      |	Get a post comment             |
-|PUT /posts/:id/comments      |	Update a post comment          |
-|DELETE /posts/:id/comments   | Delete a post comment          |
-
+|GET  /api/v1/users	      | List all the posts             |
+|POST /api/v1/users           | Create a new user              |
+|GET /api/v1/users/:id        | Get a user                     |
+|POST /api/v1/users/:id	      |	Create a new post              |
+|GET  /api/v1/posts/:id	      |	Get a post                     |
 
 ### About the dev. and production environments
 * Versions for Ruby:
