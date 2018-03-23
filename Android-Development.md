@@ -34,11 +34,12 @@ UofMeme is built on React Native and Expo. React Native is a library for making 
 
 ## Working on Expo
 1. Navigate to **UofMeme/mobile/** directory
-2. Install React Native libraries (native-base, vector-icons, react-navigation )
+2. Install React Native libraries
    ```sh
    $ yarn add native-base --save
    $ yarn add @expo/vector-icons --save
    $ yarn add react-navigation
+   $ yarn add tcomb-form-native
    ```
    To ensure all dependencies are loaded, 
    ```sh
