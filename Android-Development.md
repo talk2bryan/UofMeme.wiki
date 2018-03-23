@@ -55,6 +55,7 @@ UofMeme is built on React Native and Expo. React Native is a library for making 
 ## Running the app
 1. On XDE, click **Project** and select **Open Project**. Open the UofMeme/mobile directory.
 2. If you have your Android Emulator running, click **Device** and select **Open on Android**. If you downloaded the Expo client, click **Share** and scan the QR code on Expo client. 
+   * For Windows OS:- You can run the emulator without starting up android studio. Type  **cd PathToSdkTools\Android\sdk\tools && emulator.exe -avd Nexus_6_API_23** on the command line. Then follow step 2 above to download from expo client.  
 3. You should be able to see your app running. 
 
  
