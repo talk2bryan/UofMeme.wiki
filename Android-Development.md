@@ -38,8 +38,8 @@ UofMeme is built on React Native and Expo. React Native is a library for making 
    ```sh
    $ yarn add native-base --save
    $ yarn add @expo/vector-icons --save
-   $ yarn add react-navigation
-   $ yarn add tcomb-form-native
+   $ yarn add react-navigation --save
+   $ yarn add tcomb-form-native --save
    ```
    To ensure all dependencies are loaded, 
    ```sh
