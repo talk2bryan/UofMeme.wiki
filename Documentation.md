@@ -10,6 +10,7 @@ The API exposes the following RESTful endpoints.
 |GET /api/v1/users/:id        | Get a user                     |
 |POST /api/v1/users/:id	      |	Create a new post              |
 |GET  /api/v1/posts/:id	      |	Get a post                     |
+|POST /api/v1/login           | Create a new login             |
 
 ### About the dev. and production environments
 * Versions for Ruby:
