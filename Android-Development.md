@@ -58,6 +58,10 @@ UofMeme is built on React Native and Expo. React Native is a library for making 
    * For Windows OS:- You can run the emulator without starting up android studio. Type  **cd PathToSdkTools\Android\sdk\tools && emulator.exe -avd Nexus_6_API_23** on the command line. Then follow step 2 above to download from expo client.  
 3. You should be able to see your app running. 
 
+## Testing 
+Jest & enzyme is used to test the android mobile client. The tests create snapshots of the UI and when the tests are run, it compares the output to what it previously was in the snapshot or it updates the snapshot if the changes made were expected. 
+
+
  
 
 ## Versions
