@@ -13,7 +13,7 @@ UofMeme is built on React Native and Expo. React Native is a library for making 
 
 2. Install **React Native CLI** 
    ```sh
-   $ npm install -g react-native-cli
+   $ sudo npm install -g react-native-cli
    ```
 
 3. Install **Yarn** 
