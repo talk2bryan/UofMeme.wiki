@@ -5,12 +5,12 @@ The API exposes the following RESTful endpoints.
 
 |**Endpoint**                 |   **Functionality**            |
 |-----------------------------|--------------------------------|
-|GET  /v1/users	      | List all the posts             |
-|POST /v1/users           | Create a new user              |
-|GET /v1/users/:id        | Get a user                     |
+|GET /v1/users	              | List all the posts             |
+|POST /v1/users               | Create a new user              |
+|GET /v1/users/:id            | Get a user                     |
 |POST /v1/users/:id	      |	Create a new post              |
 |GET  /v1/posts/:id	      |	Get a post                     |
-|POST /v1/login           | Create a new login             |
+|POST /v1/login               | Create a new login             |
 
 ### About the dev. and production environments
 * Versions for Ruby:
