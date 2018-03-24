@@ -31,7 +31,7 @@ The API exposes the following RESTful endpoints.
 PROJECT_FOLDER =  "/location/of/cloned/project/on/host/computer"
 ```
 * Install ImagaMagick: ``` sudo apt-get install -y imagemagick ```
-* Install RMagic: ``` sudo apt-get install -y imagemagick libmagickcore-dev libmagickwand-dev ```
+* Install RMagick: ``` sudo apt-get install -y imagemagick libmagickcore-dev libmagickwand-dev ```
 * Clone the repository into ``` $PROJECT_FOLDER```.
 ```sh
 $ git clone git@github.com:talk2bryan/UofMeme.git
