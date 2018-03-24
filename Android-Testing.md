@@ -17,14 +17,14 @@ $ yarn add -dev enzyme enzyme-adapter-react-16 enzyme-to-json
     ]
   }
 ```
-4. In **.babelrc** add the following:
+4. In **.babelrc** add ``"react-native"`` to ``"presets": ["babel-preset-expo"]``:
 ```sh
-//Add "react-native" to this array
-"presets": ["babel-preset-expo"]
+//Your presets should now look like this
+"presets": ["babel-preset-expo", "react-native"]
 ```
 # Running Tests
 1. Navigate to the **/UofMeme/mobile** directory
-2. Run the following command:
-``sh
+2. Run the following command to test suite:
+```sh
 $ npm test
-``
+```
