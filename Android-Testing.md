@@ -24,7 +24,7 @@ $ yarn add -dev enzyme enzyme-adapter-react-16 enzyme-to-json
 ```
 # Running Tests
 1. Navigate to the **/UofMeme/mobile** directory
-2. Run the following command to test suite:
+2. Run the following command to test the Android application:
 ```sh
 $ npm test
 ```
