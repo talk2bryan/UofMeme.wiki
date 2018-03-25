@@ -28,3 +28,11 @@ $ yarn add -dev enzyme enzyme-adapter-react-16 enzyme-to-json
 ```sh
 $ npm test
 ```
+3. **If tests because of this error**
+```sh
+Received value does not match stored snapshot 1.
+```
+Run the following command:
+```sh
+$ npm test -- -u
+```
