@@ -10,36 +10,20 @@ $ yarn add -dev enzyme enzyme-adapter-react-16 enzyme-to-json
 {
   "main": "node_modules/expo/AppEntry.js",
   "private": true,
-  "dependencies": {
-    "@expo/vector-icons": "^6.3.1",
-    "expo": "^25.0.0",
-    "native-base": "^2.3.10",
-    "react": "16.2.0",
-    "react-native": "https://github.com/expo/react-native/archive/sdk-25.0.0.tar.gz",
-    "react-native-vector-icons": "^4.0.1",
-    "react-navigation": "^1.5.7",
-    "tcomb-form-native": "^0.6.11"
+  "dependencies": { 
+  //Dependencies here
   },
-  "devDependencies": {
-    "babel-jest": "^23.0.0-alpha.0",
-    "enzyme": "^3.3.0",
-    "enzyme-adapter-react-16": "^1.1.1",
-    "enzyme-to-json": "^3.3.3",
-    "jest": "^22.4.2",
-    "jest-expo": "^25.1.0",
-    "jest-serializer-enzyme": "^1.0.0",
-    "react-addons-test-utils": "^15.6.2",
-    "react-dom": "^16.2.0",
-    "react-test-renderer": "^16.2.0"
+  "devDependencies": { 
+  //devDependencies here
   },
   "scripts": {
     "test": "jest"
   },
   "jest": {
     "preset": "jest-expo",
-    "transformIgnorePatterns": [
-      "node_modules/(?!react-native|expo|react-navigation|native-base-shoutem-theme|@shoutem/theme|@shoutem/animation|@shoutem/ui|tcomb-form-native)"
-    ],
+    
+    //other jest options here
+    
     "snapshotSerializers": [
       "enzyme-to-json/serializer"
     ]
@@ -61,7 +45,7 @@ $ npm test
 ## Note: 
 If tests fail with the following message:
 ```sh
-Received value does not match stored snapshot 1.
+Received value does not match stored snapshot <snapshot #>.
 ```
 Run this command to create an updated snapshot:
 ```sh
