@@ -64,7 +64,8 @@ The server architecture can be found at https://github.com/talk2bryan/UofMeme/wi
 * Each component has a suite of unit tests.
 * We also are using the _**rspec-rails**_ testing framework. Refer to [rspec-rails homepage](https://github.com/rspec/rspec-rails)
 * And _**Travis CI**_ is used for Continuous Integration tests.
-* **You need install Google Chrome/Chromium in order for System/Acceptance tests to pass**
+* **You need to install Google Chrome/Chromium in order for System/Acceptance tests to pass**
+* More details can be found on the [Tests wiki page](https://github.com/talk2bryan/UofMeme/wiki/Tests)
 
 ### Deployments and rollbacks
 * https://github.com/talk2bryan/UofMeme/wiki/Deployment-and-Rollback-Instructions
