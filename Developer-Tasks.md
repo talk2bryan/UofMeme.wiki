@@ -8,7 +8,6 @@
 - button for users to upload their own meme
 - button to bring user to a 'create post' page
 #### Upload a meme
-- text field to receive poster's name
 - file field for poster to upload meme (image)
 - text field to receive description of post.
 - post object with data fields
