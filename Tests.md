@@ -3,10 +3,10 @@ There are two test suites. Run the `rake` command to view tests written in `serv
 ### rake
 * It begins by running the various unit and integration tests
 * Finally, it runs the system tests.
-   * The system tests is driven by `:selenium_chrome_headless`, which doesn't open a browser. * 
+   * The system tests is driven by `:selenium_chrome_headless`, which doesn't open a browser. 
    * To change this, refer to line 5 of the post_system_spec.rb located at `UofMeme/server/spec/system/post_system_spec.rb`, and line 6 of the user_system_spec.rb located at `UofMeme/server/spec/system/post_system_spec.rb`
 * Dependencies:
-   * The system tests require Google Chrome/Chromium to be installed. Simply run `sudo apt-get install chromium-browser`
+   * The system tests require Google Chrome/Chromium to be installed. Simply run `sudo apt-get install chromium-browser`. Without this, the system tests would fail.
 ### rails test
 Runs the various unit and integration tests
 ### rails test:system
