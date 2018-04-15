@@ -62,7 +62,7 @@ UofMeme is built on React Native and Expo. React Native is a library for making 
 ## Testing 
 Jest & enzyme are used to test the Android mobile client. The tests create snapshots of the UI and when the tests are run, it compares the output to what was previously in the snapshot or it updates the snapshot if the changes made were expected.
 
-Find out more about how to test the Android mobile client [here](https://github.com/talk2bryan/UofMeme/wiki/Android-Testing). 
+Find out more about how to test the Android mobile client [here](https://github.com/talk2bryan/UofMeme/wiki/Tests). 
 
 ## Versions
 * react-native-cli: 2.0.1
