@@ -21,13 +21,13 @@ $ mv ~/Downloads/memedev.pem ~/.ssh/
 ##### Add Vagrant Box
 If using a Linux machine...
 ```sh
-$ vagrant box add hashicorp/precise32
+$ vagrant box add ubuntu/trusty64
 ```
 Or use the equivalent command for your host machine OS.
 
 ##### Create the Virtual Environment
 ```sh
-$ vagrant init hashicorp/precise32
+$ vagrant init ubuntu/trusty64
 ```
 This creates a Vagrant file in the directory. Replace this file with [this Vagrantfile](https://gist.github.com/talk2bryan/25a295301b24df89403c77494eb007c4)
 
