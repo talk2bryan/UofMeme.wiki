@@ -12,7 +12,8 @@ VM username: vagrant
 VM password: vagrant
 ```
 ##### Get pem file for AWS access
-Download `memedev.pem` from [here](https://www.dropbox.com/s/veq9c4ccqhe2dk5/memedev.pem?dl=0). Store it in SSH home folder.
+Ask me for the `memedev.pem` file. Store it in SSH home folder using the following command:
+
 ```sh
 $ mv ~/Downloads/memedev.pem ~/.ssh/
 ```
