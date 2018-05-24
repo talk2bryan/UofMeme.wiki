@@ -41,8 +41,8 @@ When the machine starts, you will enter the username and password given above.
 
 - Run set-up scripts:
     ```sh
-    $ ./step_1.sh // Follow prompts like "Hit [ENTER], etc..."
-    $ ./step_2.sh
+    $ source ./step_1.sh // Follow prompts like "Hit [ENTER], etc..."
+    $ source ./step_2.sh
     ```
 - Your VM will restart with a GUI, yaay!
 - On system restart, choose vagrant user and enter password.
