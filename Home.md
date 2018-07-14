@@ -7,4 +7,4 @@ Stressed from school work? Do you want to laugh at memes while walking from one 
 UofMeme is an application aiming to promote mental health within the University of Manitoba and build a humor-based social community by facilitating sharing and interaction.
 
 
-Access UofMeme at http://uofmeme.solutions/
+
