@@ -48,6 +48,7 @@ When the machine starts, you will enter the username and password given above.
     ```
 - Your VM will restart with a GUI, yaay!
 - On system restart, choose vagrant user and enter password.
+- You will get a prompt to upgrade to 18.04.LTS, **don't upgrade!**
 - Open a Terminal window: `Ctrl + Alt + T`
 
 ##### Clone Repository
