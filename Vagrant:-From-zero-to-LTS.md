@@ -59,9 +59,15 @@ When the machine starts, you will enter the username and password given above.
     $ git config --global user.name "FirstName LastName"
     $ git config --global user.email "email@provider.com" # GitHub associated email address
     ```
-- Set up SSH key for GitHub access. Find instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
+- Generate your SSH public key:
+     ```sh
+    $ ssh-keygen -t rsa -C "yourName@vagrant" // yourName is one word, can be camelcase. 
+    
+    Hit [ENTER] throughout the rest of the prompts.
+    ```
+- Add your key to your GitHub account. Find instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
-- Now, clone repository using:
+- Now, come back to your vagrant machine, in `WORK_SPACE_LOCATION` and clone repository using:
     ```sh
         $ git clone git@github.com:talk2bryan/UofMeme.git
     ```
