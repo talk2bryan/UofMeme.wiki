@@ -49,7 +49,14 @@ When the machine starts, you will enter the username and password given above.
 - Your VM will restart with a GUI, yaay!
 - On system restart, choose vagrant user and enter password.
 - You will get a prompt to upgrade to 18.04.LTS, **don't upgrade!**
+
+##### Set console to run as login shell
 - Open a Terminal window: `Ctrl + Alt + T`
+- Click on the Profiles tab
+- Select your profile (usually Unnamed) and click Edit.
+- Click on Command tab
+- Check box 'Run command as a login shell'
+- Restart terminal
 
 ##### Clone Repository
 - Set up Git usename and email:
