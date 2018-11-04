@@ -22,7 +22,7 @@ $ mv ~/Downloads/uofmeme64.pem ~/.ssh/
 **Note:** Vagrant copies the file from this location. Change `$SOURCE_DIR/` in the Vagrantfile you will download in the following steps to reflect the location of `uofmeme64.pem` on your computer.
 
 ##### Get Vagrant set-up scripts
-Download `step_1.sh`, `step_1b.sh` and `step_2.sh` from [here](https://gist.github.com/talk2bryan/688bdec0318b7459eadcce5ae320fdc5) and save them in the location you will be executing the following vagrant commands from.
+Download `step_1.sh` and `step_2.sh` from [here](https://gist.github.com/talk2bryan/688bdec0318b7459eadcce5ae320fdc5) and save them in the location you will be executing the following vagrant commands from.
 
 ##### Create the Virtual Environment
 ```sh
@@ -44,7 +44,6 @@ When the machine starts, you will enter the username and password given above.
 - Run set-up scripts:
     ```sh
     $ ./step_1.sh // Follow prompts like "Hit [ENTER], etc...". System Restart Required
-    $ ./step_1b.sh
     $ ./step_2.sh
     ```
 - Your VM will restart with a GUI, yaay!
