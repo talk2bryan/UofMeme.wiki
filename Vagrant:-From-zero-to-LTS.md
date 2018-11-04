@@ -12,14 +12,14 @@ VM username: vagrant
 VM password: vagrant
 ```
 ##### Get pem file for AWS access
-Ask me for the `memedev.pem` file. 
+Ask me for the `uofmeme64.pem` file. 
 
 [If running Linux OS] Store it in SSH home folder using the following command:
 
 ```sh
-$ mv ~/Downloads/memedev.pem ~/.ssh/
+$ mv ~/Downloads/uofmeme64.pem ~/.ssh/
 ```
-**Note:** Vagrant copies the file from this location. Change `$SOURCE_DIR/` in the Vagrantfile you will download in the following steps to reflect the location of `memedev.pem` on your computer.
+**Note:** Vagrant copies the file from this location. Change `$SOURCE_DIR/` in the Vagrantfile you will download in the following steps to reflect the location of `uofmeme64.pem` on your computer.
 
 ##### Get Vagrant set-up scripts
 Download `step_1.sh` and `step_2.sh` from [here](https://gist.github.com/talk2bryan/688bdec0318b7459eadcce5ae320fdc5) and save them in the location you will be executing the following vagrant commands from.
@@ -34,7 +34,7 @@ Now start box:
 ```sh
     $ vagrant up
 ```
-This will will start the machine with a Command Line Interface, don't fret you got this :+1:
+This will start the machine with a Command Line Interface, don't fret you got this :+1:
 
 When the machine starts, you will enter the username and password given above. 
 > username: **vagrant**
