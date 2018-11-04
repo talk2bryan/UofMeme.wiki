@@ -54,8 +54,6 @@ When the machine starts, you will enter the username and password given above.
 ##### Clone Repository
 - Set up Git usename and email:
     ```sh
-    $ mkdir $WORK_SPACE_LOCATION
-    $ cd $WORK_SPACE_LOCATION
     $ git config --global user.name "FirstName LastName"
     $ git config --global user.email "email@provider.com" # GitHub associated email address
     ```
@@ -71,10 +69,5 @@ When the machine starts, you will enter the username and password given above.
     ```sh
         $ git clone git@github.com:talk2bryan/UofMeme.git
     ```
-- Your directory structure should look like this:
-```
-| WORK_SPACE_LOCATION
-  |-> UofMeme
-```
 
 You're all set up!
