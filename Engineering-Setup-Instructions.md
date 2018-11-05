@@ -17,6 +17,7 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
   $ rails db:environment:set RAILS_ENV=development
   $ rails db:reset
   $ rails db:migrate
-  $ rails s
+  $ rake // Run tests to make sure everything is working properly.
+  $ rails s // Start up the app on the local server.
 ``` 
 - Open a web browser ond see the app running on `localhost:3000`
