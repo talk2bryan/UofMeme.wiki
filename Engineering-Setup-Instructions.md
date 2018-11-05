@@ -8,7 +8,7 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
 ### Step 2: Post-installation steps
 - Open your favorite terminal (it should already be from Step 1).
 ```
-  $ sudo mysqld initialize --explicit_defaults_for_timestamp
+  $ sudo mysqld --initialize --explicit_defaults_for_timestamp
   $ sudo mysql
   mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ''; // This sets root password to an empty string
   $ cd UofMeme/server
