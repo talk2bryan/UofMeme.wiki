@@ -11,6 +11,7 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
   $ sudo mysqld --initialize --explicit_defaults_for_timestamp
   $ sudo mysql
   mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ''; // This sets root password to an empty string
+  mysql> exit;
   $ cd UofMeme/server
   $ rake db:create
   $ rails db:environment:set RAILS_ENV=development
