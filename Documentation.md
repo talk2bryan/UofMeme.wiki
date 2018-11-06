@@ -1,4 +1,4 @@
-UofMeme can be accessed at http://uofmeme.solutions/
+UofMeme can be accessed at http://ec2-3-16-108-107.us-east-2.compute.amazonaws.com/
 
 ### API Endpoints
 The API exposes the following RESTful endpoints.
