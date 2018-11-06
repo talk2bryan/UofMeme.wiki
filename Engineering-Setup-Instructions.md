@@ -12,7 +12,7 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
 ```
   $ sudo mysqld --initialize --explicit_defaults_for_timestamp
 ```
-   **Note:** If this does not produce an error, got to the [Run the application](https://github.com/talk2bryan/UofMeme/wiki/Engineering-Setup-Instructions/_edit#run-the-application-for-the-first-time) step.
+   **Note:** If this does **NOT** produce an error, got to the [Run the application](https://github.com/talk2bryan/UofMeme/wiki/Engineering-Setup-Instructions/_edit#run-the-application-for-the-first-time) step.
 
 If an error occurs then do the following:
 ```
