@@ -19,11 +19,11 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
 ##### [OPTIONAL]: Make MySQL more secure by running the security script. 
 ```
   $ mysql_secure_installation // Follow the prompts.
-  $ sudo service mysql restart
 ```
 
 ##### Verify MySQL is running
 ```  
+  $ sudo service mysql restart
   $ systemctl status mysql.service
 ```
 
