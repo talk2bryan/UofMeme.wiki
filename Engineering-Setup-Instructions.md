@@ -12,11 +12,19 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
 ```
   $ sudo mysql
     mysql> flush privileges;
-    mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root'; // This sets root password to an empty string
+    mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ''; // This sets root password to an empty string
     mysql> flush privileges;
     mysql> exit;
+```
+##### [OPTIONAL]: Make MySQL more secure by running the security script. 
+```
   $ mysql_secure_installation // Follow the prompts.
   $ sudo service mysql restart
+```
+
+##### Verify MySQL is running
+```  
+  $ systemctl status mysql.service
 ```
 
 #### Run the application for the first time.
