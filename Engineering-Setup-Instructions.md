@@ -16,7 +16,7 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
 
 If an error occurs then do the following:
 ```
-  $ sudo cd /var/lib
+  $ cd /var/lib
   $ sudo rm -r mysql
   $ sudo mkdir mysql
   $ sudo chown mysql:mysql mysql
