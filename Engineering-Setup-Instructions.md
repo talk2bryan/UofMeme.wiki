@@ -10,38 +10,14 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
 
 #### Finish MySQL installation
 ```
-  $ sudo mysqld --initialize --explicit_defaults_for_timestamp
-```
-   **Note:** If this does **NOT** produce an error, got to the [Run the application](https://github.com/talk2bryan/UofMeme/wiki/Engineering-Setup-Instructions/_edit#run-the-application-for-the-first-time) step.
-
-If an error occurs then do the following:
-```
-  $ cd /var/lib
-  $ sudo rm -r mysql
-  $ sudo mkdir mysql
-  $ sudo chown mysql:mysql mysql
-  $ sudo chmod 700 mysql  
-```
-  Then modify the privileges for the root user.
-  1. Open and edit `/etc/mysql/mysql.conf.d/mysqld.cnf`:
-
-      ``` $ sudo gedit /etc/mysql/mysql.conf.d/mysqld.cnf ```
-
-  2. Add `skip-grant-tables` under `[mysqld]`
-  3. Save the file.
-  4. In Terminal:  
-```
-    $ sudo service mysql restart // Restart mysql.
-    $ mysql -u root
+  $ sudo mysql
     mysql> flush privileges;
-    mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY ''; // This sets root password to an empty string
+    mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root'; // This sets root password to an empty string
+    mysql> flush privileges;
     mysql> exit;
+  $ mysql_secure_installation // Follow the prompts.
+  $ sudo service mysql restart
 ```
-  5. Go back to `/etc/mysql/mysql.conf.d/mysqld.cnf` and remove that line: `skip-grant-tables`
-  6. Save and close the file
-  7. Restart mysql service
-  8. Finally, run ``` $ sudo mysqld --initialize --explicit_defaults_for_timestamp ```
-
 
 #### Run the application for the first time.
 ```
