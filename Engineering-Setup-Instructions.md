@@ -27,7 +27,7 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
   $ systemctl status mysql.service
 ```
 
-#### Run the application for the first time.
+### Step 3: Run the application for the first time.
 ```
   $ cd UofMeme/server
   $ source ~/.rvm/scripts/rvm
