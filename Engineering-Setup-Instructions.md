@@ -30,6 +30,8 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
 #### Run the application for the first time.
 ```
   $ cd UofMeme/server
+  $ source ~/.rvm/scripts/rvm
+  $ bundle
   $ rake db:create
   $ rails db:environment:set RAILS_ENV=development
   $ rails db:reset
