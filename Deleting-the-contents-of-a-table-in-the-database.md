@@ -12,7 +12,7 @@ $ mysql -u root -p
 ```sh
 $ use uofmeme_app_production
 ```
-5. Truncate the table you want to delete (for example posts table)
+5. Delete all records from a table (without dropping the table itself). For example, posts table:
 ```sh 
-$ truncate table posts;
+$ delete from posts;
 ```
