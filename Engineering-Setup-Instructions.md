@@ -26,8 +26,10 @@ Get a working LTS version of by following [the Vagrant setup guide](https://gith
   $ sudo service mysql restart
   $ systemctl status mysql.service
 ```
+### Step 3: Change the username of your dev machine from vagrant.
+Use [this guide](https://askubuntu.com/a/34075) to achieve this. Please use a name that correctly identifies you!  (e.g.) `john-doe`
 
-### Step 3: Run the application for the first time.
+### Step 4: Run the application for the first time.
 ```
   $ cd UofMeme/server
   $ source ~/.rvm/scripts/rvm
