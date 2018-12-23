@@ -24,3 +24,26 @@ $ git status
 to review what you've done (deleted untraced files shouldnt be there anymore)  
 If you were pushing your changes: you can now set your message `git commit -m ""` then push changes.  
 If you were deleting files so you could pull: you can now `git pull origin [branch_name]` and it should work  
+
+
+
+# Code Review a Pull Request
+This example demonstrates the process of reviewing a pull request of a branch called `feature-request`.
+
+## Test the changes locally by imitating the production environment.
+1. Save and commit all changes in current working branch before you switch to the `feature-request` branch.
+2. ```$ git status``` should return 
+> > [...] nothing to commit, working directory is clean.
+3. ```$ git checkout feature-request```
+4. ```$ git pull origin feature-request```
+
+### Running the app as in prod
+1. Run `bundle` from `server` directory
+2. Run `RAILS_ENV=production rake db:create db:migrate db:seed`
+3. Run `rake secret` and copy the output
+4. `export SECRET_KEY_BASE=output-of-rake-secret`
+5. Precompile your assets with `rake assets:precompile`
+6. `RAILS_ENV=production rails s`
+7. Inspect changes on the browser at `localhost:3000`
+
+Report comments and suggest changes on the Pull Request review page. 
