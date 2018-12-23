@@ -10,11 +10,11 @@ Once in the source code of ```version.rb```
 replace the code with the following:
 ```sh
 module Bootstrap
- VERSION ||='
+ VERSION ||='4.1.3'
  BOOTSTRAP_SHA||='3b558734382ce58b51e5fc676453bfd53bba9201'
 end
 ```
 Then save and exit:
 ```sh
-$ ESC :
+$ ESC :X 
 ```
