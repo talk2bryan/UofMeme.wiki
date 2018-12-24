@@ -45,5 +45,6 @@ This example demonstrates the process of reviewing a pull request of a branch ca
 5. Precompile your assets with `rake assets:precompile`
 6. `RAILS_ENV=production rails s`
 7. Inspect changes on the browser at `localhost:3000`
+
 Should you make changes to test something, clobber the assets (`rake assets:clobber`) and re-precompile (`rake assets:precompile`).
 Report comments and suggest changes on the Pull Request review page. 
