@@ -57,4 +57,5 @@ You will need Node, the React Native command line interface, a JDK, and Android 
 
 4. Set up Android development environment
    ### Install Android Studio
+   Download Android studio from 
 
