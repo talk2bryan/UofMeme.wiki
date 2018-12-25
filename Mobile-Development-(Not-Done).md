@@ -15,11 +15,46 @@ You will need Node, the React Native command line interface, a JDK, and Android 
    $ sudo npm install -g react-native-cli
    ```
 
-3. Install recent version of **JDK 8** from [here](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+3. Install recent version of **JDK 1** 
    ```sh
-   $ apt-get update && apt-get upgrade
-   $ sudo mkdir java
-   $ cd /usr/local/java
-   $ tar -xvzf ~/Downloads/jdk-8u192-linux-x64.tar.gz
-   
+   $ sudo apt-get update && apt-get upgrade
+   $ sudo apt-get install software-properties-common
+   $ sudo add-apt-repository ppa:linuxuprising/java
+   $ sudo apt-get update
+   $ sudo apt-get install oracle-java11-installer
+   ```
+
+   Make sure you have Java installed and check for the version by running
+   ```sh
+   $ java -version
+   ```
+
+   Output should be something like: 
+   ```sh
+   Java(TM) SE Runtime Environment (build 11.0.1+13-LTS) 
+   Java HotSpot(TM) 64-Bit Server VM (build 11.0.1+13-LTS, mixed mode) 
+   ```
+
+   ### Set the JAVA_HOME variable
+   Find the Java installation path by running
+   ```sh
+   $ sudo update-alternatives --config java
+   ```
+   Copy the installation path and open the file "/etc/environment"
+   ```sh
+   $ sudo gedit /etc/environment
+   ```
+   Add the following line at the end of the file:
+   ```sh
+   JAVA_HOME="/your/java/installation-path"
+   ```
+   Save the file and then reload it. Then use "echo" to test if JAVA_HOME is set properly
+   ```sh
+   $ source /etc/environment
+   $ echo $JAVA_HOME
+   ```
+   The output should be your Java installation path. 
+
+4. Set up Android development environment
+   ### Install Android Studio
 
