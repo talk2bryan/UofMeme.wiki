@@ -46,6 +46,9 @@ When the machine starts, you will enter the username and password given above.
     $ ./step_1.sh // Follow prompts like "Hit [ENTER], etc...". System Restart Required
     $ ./step_2.sh
     ```
+- DO NOT set root user password for mysql. Just hit [ENTER}
+- Pick *lightdm* when asked for display manager 
+
 - Your VM will restart with a GUI, yaay!
 - On system restart, choose vagrant user and enter password.
 - You will get a prompt to upgrade to 18.04.LTS, **don't upgrade!**
