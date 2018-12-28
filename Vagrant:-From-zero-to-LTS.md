@@ -47,7 +47,7 @@ When the machine starts, you will enter the username and password given above.
     $ ./step_2.sh
     ```
 - DO NOT set root user password for mysql. Just hit [ENTER}
-- Pick *lightdm* when asked for display manager 
+- Pick **lightdm** when asked for display manager 
 
 - Your VM will restart with a GUI, yaay!
 - On system restart, choose vagrant user and enter password.
