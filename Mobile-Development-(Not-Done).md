@@ -85,7 +85,7 @@ You will need Node, the React Native command line interface, a JDK, and Android 
       ```
    - Type **source $HOME/.bash_profile** to load the config into your current shell. Verify that ANDROID_HOME has been added to your path by running **echo $PATH**
 
-5. Watchman
+5. **Watchman**
    ```sh
    $ git clone https://github.com/facebook/watchman.git
    $ cd watchman
