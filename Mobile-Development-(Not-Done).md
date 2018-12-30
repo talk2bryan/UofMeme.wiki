@@ -3,7 +3,7 @@
 ## Getting Started
 You will need Node, the React Native command line interface, a JDK, and Android Studio.
 
-**NOTE: You might have to increase the disk size of your VM from the default 10GB to ~20GB. Follow this [guide](https://stackoverflow.com/questions/11659005/how-to-resize-a-virtualbox-vmdk-file).**
+**NOTE: You might have to increase the disk size of your VM from the default 10GB to ~20GB for Android Studio. Follow this [guide](https://stackoverflow.com/questions/11659005/how-to-resize-a-virtualbox-vmdk-file).**
 
 1. Install **Node**
    ```sh
@@ -61,8 +61,9 @@ You will need Node, the React Native command line interface, a JDK, and Android 
    ### Install Android Studio
    - Download Android studio from [here](https://developer.android.com/studio/). 
    - Unzip the downloaded .zip file to /usr/local/
-   ```sh
-   $ sudo /usr/local/android-studio/bin/studio.sh 
-   ```
+      ```sh
+      $ sudo /usr/local/android-studio/bin/studio.sh 
+      ```
+   - Make sure the following boxes are checked: **Android SDK, Android SDK Platform, Android Virtual Device**
 
 
