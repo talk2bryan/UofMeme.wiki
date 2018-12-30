@@ -3,6 +3,8 @@
 ## Getting Started
 You will need Node, the React Native command line interface, a JDK, and Android Studio.
 
+**NOTE: You might have to increase the disk size of your VM from the default 10GB to ~20GB. Follow this [guide](https://stackoverflow.com/questions/11659005/how-to-resize-a-virtualbox-vmdk-file).**
+
 1. Install **Node**
    ```sh
       $ curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
