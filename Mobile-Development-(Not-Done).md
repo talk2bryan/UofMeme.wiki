@@ -3,7 +3,7 @@
 ## Getting Started
 You will need Node, the React Native command line interface, a JDK, and Android Studio.
 
-**NOTE: You might have to increase the disk size of your VM from the default 10GB to ~20GB for Android Studio. Follow this [guide](https://stackoverflow.com/questions/11659005/how-to-resize-a-virtualbox-vmdk-file).**
+**NOTE: You might have to increase the disk size of your VM from the default 10GB to ~35GB for Android Studio. Follow this [guide](https://stackoverflow.com/questions/11659005/how-to-resize-a-virtualbox-vmdk-file).**
 
 1. Install **Node**
    ```sh
@@ -64,6 +64,34 @@ You will need Node, the React Native command line interface, a JDK, and Android 
       ```sh
       $ sudo /usr/local/android-studio/bin/studio.sh 
       ```
-   - Make sure the following boxes are checked: **Android SDK, Android SDK Platform, Android Virtual Device**
+   - Make sure the following boxes are checked upon installation: **Android SDK, Android SDK Platform, Android Virtual Device**
+   - Once setup has finalized and you're presented with the Welcome screen, proceed to the next step.
+   ### Install the Android SDK
+   - Android Studio installs the latest Android SDK by default. Building a React Native app with native code, however, requires the Android 8.1 (Oreo) SDK in particular. Additional Android SDKs can be installed through the SDK Manager in Android Studio.
+   - The SDK Manager can be accessed from the "Welcome to Android Studio" screen. Click on "Configure", then select "SDK Manager".
+   - Select the "SDK Platforms" tab from within the SDK Manager, then check the box next to "Show Package Details" in the bottom right corner. Look for and expand the Android 8.1 (Oreo) entry, then make sure the following items are checked: **Android SDK Platform 27** & **Intel x86 Atom_64 System Image** and/or **Google APIs Intel x86 Atom System Image**
+   
+   - Next, select the "SDK Tools" tab and check the box next to "Show Package Details" here as well. Look for and expand the "Android SDK Build-Tools" entry, then make sure that 27.0.3 is selected.
+   - Finally, click "Apply" to download and install the Android SDK and related build tools.
 
+   ### Configure the ANDROID_HOME environment variable
+   - Add the following lines to your $HOME/.bash_profile config file:
+      ```
+      export ANDROID_HOME=$HOME/Android/Sdk
+      export PATH=$PATH:$ANDROID_HOME/emulator
+      export PATH=$PATH:$ANDROID_HOME/tools
+      export PATH=$PATH:$ANDROID_HOME/tools/bin
+      export PATH=$PATH:$ANDROID_HOME/platform-tools
+      ```
+   - Type **source $HOME/.bash_profile** to load the config into your current shell. Verify that ANDROID_HOME has been added to your path by running **echo $PATH**
 
+5. Watchman
+   ```sh
+   $ git clone https://github.com/facebook/watchman.git
+   $ cd watchman
+   $ git checkout v4.9.0  # the latest stable release
+   $ ./autogen.sh
+   $ ./configure
+   $ sudo apt-get install python-dev
+   $ make
+   $ sudo make install
