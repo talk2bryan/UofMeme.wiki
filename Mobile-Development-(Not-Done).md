@@ -95,3 +95,7 @@ You will need Node, the React Native command line interface, a JDK, and Android 
    $ sudo apt-get install python-dev
    $ make
    $ sudo make install
+
+***
+
+NOTE: Make a **local.properties** file in mobile/UofMeme/android/ and edit the sdk.dir with your username. 
