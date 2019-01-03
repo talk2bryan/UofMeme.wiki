@@ -91,11 +91,12 @@ You will need Node, the React Native command line interface, a JDK, and Android 
    $ git clone https://github.com/facebook/watchman.git
    $ cd watchman
    $ git checkout v4.9.0  # the latest stable release
+   $ sudo apt-get install -y autoconf automake build-essential python-dev
    $ ./autogen.sh
    $ ./configure
-   $ sudo apt-get install python-dev
    $ make
    $ sudo make install
+   $ watchman --version
 
 ***
 
