@@ -17,7 +17,7 @@ You will need Node, the React Native command line interface, a JDK, and Android 
    $ sudo npm install -g react-native-cli
    ```
 
-3. Install recent version of **JDK 1** 
+3. Install recent version of **JDK 11** 
    ```sh
    $ sudo apt-get update && apt-get upgrade
    $ sudo apt-get install software-properties-common
