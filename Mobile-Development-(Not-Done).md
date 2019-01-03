@@ -60,12 +60,12 @@ You will need Node, the React Native command line interface, a JDK, and Android 
 4. Set up Android development environment
    ### Install Android Studio
    - Download Android studio from [here](https://developer.android.com/studio/). 
-   - Unzip the downloaded .zip file to /usr/local/
+   - Unzip the downloaded .zip file and run: 
       ```sh
       $ sudo /usr/local/android-studio/bin/studio.sh 
       ```
    - Make sure the following boxes are checked upon installation: **Android SDK, Android SDK Platform, Android Virtual Device**
-   - Also, make the Android SDK is installed in your home folder (~/Android/Sdk)
+   - Also, make sure the Android SDK is installed in your home folder (~/Android/Sdk)
    - Once setup has finalized and you're presented with the Welcome screen, proceed to the next step.
    ### Install the Android SDK
    - Android Studio installs the latest Android SDK by default. Building a React Native app with native code, however, requires the Android 8.1 (Oreo) SDK in particular. Additional Android SDKs can be installed through the SDK Manager in Android Studio.
