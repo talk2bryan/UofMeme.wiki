@@ -108,6 +108,7 @@ NOTE: Make a **local.properties** file in mobile/UofMeme/android/ and edit the s
 2. Install React Native libraries
    ```sh
    $ npm install native-base --save
+   $ npm install react-navigation --save
    ```
    To ensure all dependencies are loaded, 
    ```sh
