@@ -101,3 +101,20 @@ You will need Node, the React Native command line interface, a JDK, and Android 
 ***
 
 NOTE: Make a **local.properties** file in mobile/UofMeme/android/ and edit the sdk.dir with your username. 
+
+
+## Libraries
+1. Navigate to **UofMeme/mobile/** directory
+2. Install React Native libraries
+   ```sh
+   $ npm install native-base --save
+   ```
+   To ensure all dependencies are loaded, 
+   ```sh
+   $ npm install
+   ``` 
+
+3. Install peer dependencies
+   ```sh
+   $ react-native link
+   ```
