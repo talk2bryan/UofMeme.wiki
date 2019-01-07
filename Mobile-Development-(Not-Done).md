@@ -62,7 +62,7 @@ You will need Node, the React Native command line interface, a JDK, and Android 
    - Download Android studio from [here](https://developer.android.com/studio/). 
    - Unzip the downloaded .zip file and run: 
       ```sh
-      $ sudo /usr/local/android-studio/bin/studio.sh 
+      $ ./android-studio/bin/studio.sh 
       ```
    - Make sure the following boxes are checked upon installation: **Android SDK, Android SDK Platform, Android Virtual Device**
    - Also, make sure the Android SDK is installed in your home folder (~/Android/Sdk)
