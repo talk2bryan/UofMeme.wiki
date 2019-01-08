@@ -109,6 +109,7 @@ NOTE: Make a **local.properties** file in mobile/UofMeme/android/ and edit the s
    ```sh
    $ npm install native-base --save
    $ npm install react-navigation --save
+   $ npm install --save react-native-gesture-handler
    ```
    To ensure all dependencies are loaded, 
    ```sh
