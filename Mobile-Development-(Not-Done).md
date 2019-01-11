@@ -103,15 +103,10 @@ You will need Node, the React Native command line interface, a JDK, and Android 
 NOTE: Make a **local.properties** file in mobile/UofMeme/android/ and edit the sdk.dir with your username. 
 
 
-## Libraries
+## Running UofMeme
 1. Navigate to **UofMeme/mobile/** directory
 2. Install React Native libraries
-   ```sh
-   $ npm install native-base --save
-   $ npm install react-navigation --save
-   $ npm install react-native-gesture-handler --save
-   $ npm install react-native-vector-icons --save
-   ```
+
    To ensure all dependencies are loaded, 
    ```sh
    $ npm install
