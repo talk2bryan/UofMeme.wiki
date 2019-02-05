@@ -42,3 +42,9 @@ Use [this guide](https://askubuntu.com/a/34075) to achieve this. Please use a na
   $ rails s // Start up the app on the local server.
 ``` 
 - Open a web browser ond see the app running on `localhost:3000`
+
+
+### Step 5: Change username on dev machine
+The default username will be `vagrant`. We don't want this for a number of good reasons. Please use a unique alias say `jdoe` for `John Doe`.
+
+Ref: [this](https://github.com/talk2bryan/UofMeme/issues/173) issue.
